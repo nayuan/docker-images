@@ -1,1 +1,1 @@
-FROM nacos/nacos-server:v3.2.1-2026.04.03
+FROM nacos/nacos-server:v3.3.1
